@@ -1,0 +1,99 @@
+---
+import Site from "../layouts/Site.astro";
+import "../styles/gallery.css";
+import { categories, editorialSlots, galleryPhotos } from "../lib/gallery";
+
+const photos = galleryPhotos();
+const slots = editorialSlots(photos.length);
+const total = photos.length;
+const countOf = (id: string) => photos.filter((p) => p.category === id).length;
+const plural = (n: number) => `${n} photo${n === 1 ? "" : "s"}`;
+const expandIcon = "M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7";
+---
+<Site title="Gallery" description="Photos of live sound, cameras and show calling, and events at PictureThis Production.">
+  <div class="pt-gal" data-pt-gal data-total={total}>
+    <section class="pt-gal-intro" aria-labelledby="pt-gal-title">
+      <div>
+        <p class="pt-gal-eb">Gallery · Real gear, real crews</p>
+        <h1 id="pt-gal-title" class="pt-gal-title">Real gear.<br/>Real crews.</h1>
+      </div>
+      <div>
+        <p class="pt-gal-lede">Free, hands-on training in sound, cameras, lighting and streaming, learned on real shows beside working technicians.</p>
+        <p class="pt-gal-prov">Event photos come from PictureThis visits. The rest is illustrative stock imagery, not actual participants.</p>
+      </div>
+    </section>
+
+    <div class="pt-gal-fb">
+      <div class="pt-gal-chips" role="group" aria-label="Filter photos by category" data-gal-chips hidden>
+        <button class="pt-gal-chip" type="button" aria-pressed="true" data-cat="all" data-label="All">All<span class="n">{total}</span></button>
+        {categories.map((c) => (
+          <button class="pt-gal-chip" type="button" aria-pressed="false" data-cat={c.id} data-label={c.label}>{c.label}<span class="n">{countOf(c.id)}</span></button>
+        ))}
+      </div>
+      <p class="pt-gal-status" role="status" data-gal-status>{plural(total)}</p>
+    </div>
+
+    <ul class="pt-gal-grid" aria-label="Photos" data-gal-grid>
+      {photos.map((p, i) => (
+        <li class="pt-gal-ph" data-cat={p.category} style={`--span:${slots[i].span};--h:${slots[i].height}px;--mspan:${slots[i].mspan};--mh:${slots[i].mheight}px`}>
+          <button class="pt-gal-tile" type="button" aria-label={`Open photo: ${p.caption}`}
+            data-src={p.image} data-alt={p.alt} data-caption={p.caption} data-cat-label={p.categoryLabel} data-prov={p.provenance}>
+            <span class="pt-gal-img">
+              <img src={p.image} alt={p.alt} decoding="async" {...(i === 0 ? { loading: "eager", fetchpriority: "high" } : { loading: "lazy" })}/>
+              <span class="pt-gal-x" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d={expandIcon}/></svg></span>
+              <span class="pt-gal-fail" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 2l20 20M10.4 4H19a2 2 0 0 1 2 2v8.6M21 19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5"/><path d="m3 16 5-5 4 4M14 13l1-1 6 6"/></svg>
+                <b>Photo unavailable</b><span>Tap to try again</span>
+              </span>
+            </span>
+            <span class="pt-gal-c">
+              <span class="pt-gal-cat">{p.categoryLabel}{p.dateLabel && <i> · {p.dateLabel}</i>}</span>
+              <span class="pt-gal-cap">{p.caption}</span>
+            </span>
+          </button>
+        </li>
+      ))}
+    </ul>
+
+    <div class="pt-gal-empty" data-gal-empty hidden>
+      <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>
+      <h2>No photos in this category yet</h2>
+      <p>We haven’t added <span data-gal-empty-name>these</span> photos yet. Browse everything we have in the meantime.</p>
+      <button class="pt-gal-btn" type="button" data-gal-reset>Show all photos</button>
+    </div>
+
+    <dialog class="pt-lb" aria-label="Photo viewer" data-gal-lb>
+      <div class="pt-lb-head">
+        <p class="pt-lb-count" aria-live="polite"><span data-lb-i>1</span> / <span data-lb-n>{total}</span></p>
+        <span class="pt-lb-tag pt-lb-d" data-lb-cat></span>
+        <button class="pt-lb-close" type="button" aria-label="Close photo viewer" data-lb-close>
+          <span>Close</span><kbd class="pt-lb-d">Esc</kbd>
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="pt-lb-stage" data-lb-stage>
+        <button class="pt-lb-nav pt-lb-d" type="button" aria-label="Previous photo" data-lb-prev><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button>
+        <img class="pt-lb-img" alt="" data-lb-img/>
+        <button class="pt-lb-nav pt-lb-d" type="button" aria-label="Next photo" data-lb-next><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></button>
+      </div>
+      <div class="pt-lb-bottom">
+        <div class="pt-lb-meta">
+          <span class="pt-lb-tag pt-lb-m" data-lb-cat></span>
+          <p class="pt-lb-cap" data-lb-cap></p>
+          <p class="pt-lb-prov" data-lb-prov></p>
+        </div>
+        <div class="pt-lb-keys pt-lb-d" aria-hidden="true">
+          <kbd>‹</kbd><kbd>›</kbd><span>Browse</span><kbd class="pt-lb-esc">Esc</kbd><span>Close</span>
+        </div>
+        <div class="pt-lb-phone pt-lb-m">
+          <button class="pt-lb-nav" type="button" aria-label="Previous photo" data-lb-prev><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button>
+          <span>Swipe or use the arrows</span>
+          <button class="pt-lb-nav" type="button" aria-label="Next photo" data-lb-next><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></button>
+        </div>
+      </div>
+    </dialog>
+  </div>
+  <script>
+    import "../scripts/photo-gallery.ts";
+  </script>
+</Site>

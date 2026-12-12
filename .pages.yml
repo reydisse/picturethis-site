@@ -216,6 +216,70 @@ content:
         options:
           format: markdown
 
+  - name: gallery
+    label: Gallery
+    type: file
+    path: src/data/gallery.json
+    format: json
+    fields:
+      - name: photos
+        label: Photos
+        description: Shown on /gallery/ in this order. The first photo is the large lead image. Drag to reorder.
+        type: object
+        list: true
+        fields:
+          - name: image
+            label: Photo
+            description: Upload a consented photo. Up to about 1500px on the long side keeps the page fast.
+            type: image
+            required: true
+          - name: category
+            label: Category
+            type: select
+            required: true
+            options:
+              values:
+                - name: sound
+                  label: Sound
+                - name: cameras
+                  label: Cameras & video
+                - name: show-calling
+                  label: Show calling
+                - name: events
+                  label: Events & visits
+                - name: lighting
+                  label: Lighting & streaming
+          - name: caption
+            label: Caption
+            description: The line people read under the photo. Don't add names, credits or numbers the site doesn't already state.
+            type: string
+            required: true
+          - name: alt
+            label: Description for screen readers (alt text)
+            description: What is visible in the photo, under 125 characters. Don't start with "image of".
+            type: string
+            required: true
+            options:
+              maxlength: 125
+          - name: kind
+            label: Where the photo is from
+            type: select
+            required: true
+            default: event
+            options:
+              values:
+                - name: event
+                  label: A PictureThis event or visit (real photo)
+                - name: stock
+                  label: Illustrative stock photo
+          - name: date
+            label: Event date
+            description: For event photos. Shown next to the category, for example "Dec 11, 2026".
+            type: date
+            default: ""
+            options:
+              format: yyyy-MM-dd
+
   - name: settings
     label: Site settings
     type: file
