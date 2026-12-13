@@ -1,6 +1,102 @@
 {
   "photos": [
     {
+      "image": "/images/gallery-camera-operator-gimbal.jpg",
+      "category": "cameras",
+      "alt": "Camera operator running a gimbal rig during a live show",
+      "caption": "Camera operator on a gimbal rig, live show",
+      "kind": "event",
+      "date": ""
+    },
+    {
+      "image": "/images/gallery-director-switcher.jpg",
+      "category": "cameras",
+      "alt": "Director at the video switcher during a live show",
+      "caption": "Directing the show from the switcher",
+      "kind": "event",
+      "date": ""
+    },
+    {
+      "image": "/images/gallery-stage-manager-tablet.jpg",
+      "category": "show-calling",
+      "alt": "Stage manager with a tablet and headset backstage",
+      "caption": "Stage manager running the floor",
+      "kind": "event",
+      "date": ""
+    },
+    {
+      "image": "/images/gallery-comms-operator.jpg",
+      "category": "show-calling",
+      "alt": "Crew member on comms with a headset during a show",
+      "caption": "On comms during the show",
+      "kind": "event",
+      "date": ""
+    },
+    {
+      "image": "/images/gallery-graphics-operator.jpg",
+      "category": "lighting",
+      "alt": "Graphics operator at a laptop during a live show",
+      "caption": "Graphics operator mid-show",
+      "kind": "event",
+      "date": ""
+    },
+    {
+      "image": "/images/gallery-camera-operator-led-wall.jpg",
+      "category": "cameras",
+      "alt": "Camera operator filming in front of an LED wall",
+      "caption": "Camera operator in front of the LED wall",
+      "kind": "event",
+      "date": ""
+    },
+    {
+      "image": "/images/gallery-ronin-operator.jpg",
+      "category": "cameras",
+      "alt": "Operator running a Ronin rig during a live event",
+      "caption": "Ronin operator at work",
+      "kind": "event",
+      "date": ""
+    },
+    {
+      "image": "/images/gallery-tripod-camera-operator.jpg",
+      "category": "cameras",
+      "alt": "Camera operator behind a tripod camera at a live show",
+      "caption": "Tripod camera position",
+      "kind": "event",
+      "date": ""
+    },
+    {
+      "image": "/images/gallery-camera-operator-stage.jpg",
+      "category": "cameras",
+      "alt": "Camera operator filming a performer on stage",
+      "caption": "Filming the stage from the pit",
+      "kind": "event",
+      "date": ""
+    },
+    {
+      "image": "/images/gallery-stage-manager-blue.jpg",
+      "category": "show-calling",
+      "alt": "Stage manager watching the show from the wings",
+      "caption": "Stage manager in the wings",
+      "kind": "event",
+      "date": ""
+    },
+    {
+      "image": "/images/picturethis-team-with-honourable-judy-sgro.jpg",
+      "category": "events",
+      "alt": "The PictureThis team standing with the Honourable Judy Sgro",
+      "caption": "The PictureThis team with the Honourable Judy Sgro, MP for Humber River-Black Creek, at 139 Millwick Dr.",
+      "kind": "event",
+      "date": "2026-12-11"
+    },
+    {
+      "image": "/images/honourable-judy-sgro-in-conversation-with-our-team.jpg",
+      "category": "events",
+      "alt": "The Honourable Judy Sgro in conversation with the PictureThis team",
+      "caption": "The Honourable Judy Sgro in conversation with the PictureThis team",
+      "kind": "event",
+      "date": "2026-12-11"
+    },
+    {
       "image": "/images/live-event-sound-engineer.jpg",
       "category": "sound",
       "alt": "Sound engineer at a control desk during a live event",
@@ -63,22 +159,6 @@
       "caption": "Camera crew filming in front of an audience",
       "kind": "stock",
       "date": ""
-    },
-    {
-      "image": "/images/picturethis-team-with-honourable-judy-sgro.jpg",
-      "category": "events",
-      "alt": "The PictureThis team standing with the Honourable Judy Sgro",
-      "caption": "The PictureThis team with the Honourable Judy Sgro, MP for Humber River-Black Creek, at 139 Millwick Dr.",
-      "kind": "event",
-      "date": "2026-12-11"
-    },
-    {
-      "image": "/images/honourable-judy-sgro-in-conversation-with-our-team.jpg",
-      "category": "events",
-      "alt": "The Honourable Judy Sgro in conversation with the PictureThis team",
-      "caption": "The Honourable Judy Sgro in conversation with the PictureThis team",
-      "kind": "event",
-      "date": "2026-12-11"
     },
     {
       "image": "/images/show-caller-headset.jpg",
