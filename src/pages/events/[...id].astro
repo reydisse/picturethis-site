@@ -10,7 +10,7 @@ const { Content } = await render(event);
 const d = event.data;
 const tile = dateTile(event);
 const past = isPast(event);
-const calendar = icsHref(event, 'https://picturethis-production.com');
+const calendar = icsHref(event, 'https://picturethisproduction.org');
 const more = (await publishedEvents()).filter(x => x.id !== event.id && !isPast(x)).slice(0, 2);
 ---
 <Site title={d.title} description={d.summary}>

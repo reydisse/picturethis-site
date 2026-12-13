@@ -49,8 +49,8 @@ export async function onRequest({ request, env }) {
         'Content-Type': 'application/json',
       },
       body: JSON.stringify({
-        from: 'PictureThis Production <hello@picturethis-production.com>',
-        to: ['hello@picturethis-production.com'],
+        from: 'PictureThis Production <hello@picturethisproduction.org>',
+        to: ['hello@picturethisproduction.org'],
         reply_to: email.trim(),
         subject,
         text,
@@ -85,10 +85,10 @@ const acknowledgementHeader = `<!DOCTYPE html>
 const acknowledgementFooter = `</td></tr><tr><td class="px" style="padding:30px 48px 42px;font-family:'DM Sans',Arial,sans-serif;font-size:17px;line-height:1.55;color:#1B2455;">
 <div>Talk soon,</div>
 <div style="font-weight:700;">The PictureThis Production team</div>
-<div><a href="mailto:hello@picturethis-production.com" style="color:#2438A0;">hello@picturethis-production.com</a></div>
+<div><a href="mailto:hello@picturethisproduction.org" style="color:#2438A0;">hello@picturethisproduction.org</a></div>
 </td></tr><tr><td class="px" style="background-color:#1B2455;padding:36px 48px;font-family:'DM Sans',Arial,sans-serif;">
 <div style="font-family:'Archivo Narrow','Arial Narrow',Arial,sans-serif;font-weight:700;text-transform:uppercase;line-height:0.95;font-size:22px;color:#FFFFFF;">PictureThis<br>Production</div>
-<div style="font-size:14px;line-height:1.6;color:#C8CEEA;padding-top:14px;"><a href="https://maps.google.com/?q=139+Millwick+Dr,+Toronto,+ON+M9L+1Y7" style="color:#C8CEEA;text-decoration:none;">139 Millwick Dr, Toronto, ON M9L 1Y7</a> &middot; <a href="https://picturethis-production.com" style="color:#FFFFFF;">picturethis-production.com</a></div>
+<div style="font-size:14px;line-height:1.6;color:#C8CEEA;padding-top:14px;"><a href="https://maps.google.com/?q=139+Millwick+Dr,+Toronto,+ON+M9L+1Y7" style="color:#C8CEEA;text-decoration:none;">139 Millwick Dr, Toronto, ON M9L 1Y7</a> &middot; <a href="https://picturethisproduction.org" style="color:#FFFFFF;">picturethisproduction.org</a></div>
 <div style="font-size:14px;font-weight:700;letter-spacing:0.06em;color:#FFFFFF;padding-top:12px;">Free training. Real shows. A real path into the industry.</div>
 </td></tr>
 </table></td></tr></table>
@@ -125,10 +125,10 @@ const acknowledgementCopy = {
 <div style="font-size:15px;line-height:1.6;color:#5A607A;padding-top:14px;font-family:'DM Sans',Arial,sans-serif;">At <a href="https://maps.google.com/?q=139+Millwick+Dr,+Toronto,+ON+M9L+1Y7" style="color:#5A607A;text-decoration:none;">139 Millwick Dr, Toronto</a>. Real gear, beside working technicians. No experience needed.</div></td></tr><tr><td class="px" style="padding:18px 48px 0;font-family:'DM Sans',Arial,sans-serif;"><p style="margin:0 0 14px 0;font-size:17px;line-height:1.65;color:#2B3263;">If you applied for someone else, or your plans change, just reply to this email.</p></td></tr><tr><td class="px" style="padding:30px 48px 42px;font-family:'DM Sans',Arial,sans-serif;font-size:17px;line-height:1.55;color:#1B2455;">
 <div>Talk soon,</div>
 <div style="font-weight:700;">The PictureThis Production team</div>
-<div><a href="mailto:hello@picturethis-production.com" style="color:#2438A0;">hello@picturethis-production.com</a></div>
+<div><a href="mailto:hello@picturethisproduction.org" style="color:#2438A0;">hello@picturethisproduction.org</a></div>
 </td></tr><tr><td class="px" style="background-color:#1B2455;padding:36px 48px;font-family:'DM Sans',Arial,sans-serif;">
 <div style="font-family:'Archivo Narrow','Arial Narrow',Arial,sans-serif;font-weight:700;text-transform:uppercase;line-height:0.95;font-size:22px;color:#FFFFFF;">PictureThis<br>Production</div>
-<div style="font-size:14px;line-height:1.6;color:#C8CEEA;padding-top:14px;"><a href="https://maps.google.com/?q=139+Millwick+Dr,+Toronto,+ON+M9L+1Y7" style="color:#C8CEEA;text-decoration:none;">139 Millwick Dr, Toronto, ON M9L 1Y7</a> &middot; <a href="https://picturethis-production.com" style="color:#FFFFFF;">picturethis-production.com</a></div>
+<div style="font-size:14px;line-height:1.6;color:#C8CEEA;padding-top:14px;"><a href="https://maps.google.com/?q=139+Millwick+Dr,+Toronto,+ON+M9L+1Y7" style="color:#C8CEEA;text-decoration:none;">139 Millwick Dr, Toronto, ON M9L 1Y7</a> &middot; <a href="https://picturethisproduction.org" style="color:#FFFFFF;">picturethisproduction.org</a></div>
 <div style="font-size:14px;font-weight:700;letter-spacing:0.06em;color:#FFFFFF;padding-top:12px;">Free training. Real shows. A real path into the industry.</div>
 </td></tr>
 </table></td></tr></table>
@@ -149,9 +149,9 @@ If you applied for someone else, or your plans change, just reply to this email.
 
 Talk soon,
 The PictureThis Production team
-hello@picturethis-production.com
+hello@picturethisproduction.org
 
-PictureThis Production · 139 Millwick Dr, Toronto, ON M9L 1Y7 · picturethis-production.com
+PictureThis Production · 139 Millwick Dr, Toronto, ON M9L 1Y7 · picturethisproduction.org
 Free training. Real shows. A real path into the industry.`,
   },
   mentor: {
@@ -184,10 +184,10 @@ Free training. Real shows. A real path into the industry.`,
 </td></tr><tr><td class="px" style="padding:30px 48px 42px;font-family:'DM Sans',Arial,sans-serif;font-size:17px;line-height:1.55;color:#1B2455;">
 <div>Talk soon,</div>
 <div style="font-weight:700;">The PictureThis Production team</div>
-<div><a href="mailto:hello@picturethis-production.com" style="color:#2438A0;">hello@picturethis-production.com</a></div>
+<div><a href="mailto:hello@picturethisproduction.org" style="color:#2438A0;">hello@picturethisproduction.org</a></div>
 </td></tr><tr><td class="px" style="background-color:#1B2455;padding:36px 48px;font-family:'DM Sans',Arial,sans-serif;">
 <div style="font-family:'Archivo Narrow','Arial Narrow',Arial,sans-serif;font-weight:700;text-transform:uppercase;line-height:0.95;font-size:22px;color:#FFFFFF;">PictureThis<br>Production</div>
-<div style="font-size:14px;line-height:1.6;color:#C8CEEA;padding-top:14px;"><a href="https://maps.google.com/?q=139+Millwick+Dr,+Toronto,+ON+M9L+1Y7" style="color:#C8CEEA;text-decoration:none;">139 Millwick Dr, Toronto, ON M9L 1Y7</a> &middot; <a href="https://picturethis-production.com" style="color:#FFFFFF;">picturethis-production.com</a></div>
+<div style="font-size:14px;line-height:1.6;color:#C8CEEA;padding-top:14px;"><a href="https://maps.google.com/?q=139+Millwick+Dr,+Toronto,+ON+M9L+1Y7" style="color:#C8CEEA;text-decoration:none;">139 Millwick Dr, Toronto, ON M9L 1Y7</a> &middot; <a href="https://picturethisproduction.org" style="color:#FFFFFF;">picturethisproduction.org</a></div>
 <div style="font-size:14px;font-weight:700;letter-spacing:0.06em;color:#FFFFFF;padding-top:12px;">Free training. Real shows. A real path into the industry.</div>
 </td></tr>
 </table></td></tr></table>
@@ -207,9 +207,9 @@ How mentoring works here
 
 Talk soon,
 The PictureThis Production team
-hello@picturethis-production.com
+hello@picturethisproduction.org
 
-PictureThis Production · 139 Millwick Dr, Toronto, ON M9L 1Y7 · picturethis-production.com
+PictureThis Production · 139 Millwick Dr, Toronto, ON M9L 1Y7 · picturethisproduction.org
 Free training. Real shows. A real path into the industry.`,
   },
   equipment: {
@@ -228,9 +228,9 @@ PictureThis is a nonprofit. We aren’t a registered charity, so we can’t issu
 
 Talk soon,
 The PictureThis Production team
-hello@picturethis-production.com
+hello@picturethisproduction.org
 
-PictureThis Production · 139 Millwick Dr, Toronto, ON M9L 1Y7 · picturethis-production.com`,
+PictureThis Production · 139 Millwick Dr, Toronto, ON M9L 1Y7 · picturethisproduction.org`,
   },
   other: {
     subject: 'Thanks for reaching out',
@@ -263,9 +263,9 @@ Ways to partner: host a training day · lend gear · fund a cohort · hire our g
 
 Talk soon,
 The PictureThis Production team
-hello@picturethis-production.com
+hello@picturethisproduction.org
 
-PictureThis Production · 139 Millwick Dr, Toronto, ON M9L 1Y7 · picturethis-production.com
+PictureThis Production · 139 Millwick Dr, Toronto, ON M9L 1Y7 · picturethisproduction.org
 Free training. Real shows. A real path into the industry.`,
   },
 };
@@ -289,7 +289,7 @@ async function sendAcknowledgement(env, email, firstName, interest) {
       'Content-Type': 'application/json',
     },
     body: JSON.stringify({
-      from: 'PictureThis Production <hello@picturethis-production.com>',
+      from: 'PictureThis Production <hello@picturethisproduction.org>',
       to: [email],
       subject: `${copy.subject}, ${firstName}`,
       text,
