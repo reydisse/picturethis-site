@@ -1,6 +1,6 @@
 import site from "./data/site.json";
 
-export const contactEmail = "hello@picturethis-production.com";
+export const contactEmail = "hello@picturethisproduction.org";
 
 /**
  * Where the site's forms deliver: the Pages Function in functions/api/enquiry.js. It emails

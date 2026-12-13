@@ -70,7 +70,7 @@ export function icsHref(event: SiteEvent, siteUrl: string): string | undefined {
   const esc = (s: string) => s.replace(/[\;,]/g, (c) => `\\${c}`).replace(/\n/g, "\\n");
   const ics = [
     "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//PictureThis Production//Events//EN", "BEGIN:VEVENT",
-    `UID:${event.id}@picturethis-production.com`, `DTSTAMP:${day(new Date())}T000000Z`,
+    `UID:${event.id}@picturethisproduction.org`, `DTSTAMP:${day(new Date())}T000000Z`,
     `DTSTART;VALUE=DATE:${day(start)}`, `DTEND;VALUE=DATE:${day(after)}`,
     `SUMMARY:${esc(title)}`, `DESCRIPTION:${esc(`${summary}\n${siteUrl}/events/${event.id}/`)}`, `LOCATION:${esc(location)}`,
     "END:VEVENT", "END:VCALENDAR",

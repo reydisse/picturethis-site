@@ -18,7 +18,7 @@ document.querySelectorAll('[data-enquiry-form]').forEach((form, formIndex) => {
     status.hidden = false;
   };
   const endpoint = form.dataset.endpoint || '/api/enquiry';
-  const contact = form.dataset.contact || 'hello@picturethis-production.com';
+  const contact = form.dataset.contact || 'hello@picturethisproduction.org';
   const fields = [...form.querySelectorAll('input:not([type=hidden]), select')];
   const errors = fields.map((field, index) => {
     const error = document.createElement('span');
