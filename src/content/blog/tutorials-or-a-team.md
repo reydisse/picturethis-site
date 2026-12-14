@@ -3,8 +3,8 @@ title: "Tutorials or a Team"
 date: 2026-12-14
 author: "PictureThis Production"
 summary: "Videos can teach you which button does what. They cannot put a crew around you, a mentor beside you, or a real show in front of you."
-photo: "/images/gallery-comms-operator.jpg"
-photo_caption: "On comms, where the crew hears the call before the audience sees the cut."
+photo: "/images/gallery-stage-manager-blue.jpg"
+photo_caption: "Stage management on a live show, where the team moves as one."
 pull_quote: "Nobody becomes crew alone."
 draft: false
 ---
