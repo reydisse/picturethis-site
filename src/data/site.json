@@ -1,12 +1,13 @@
 {
   "announcement": {
-    "lead": "January cohort · Applications open.",
+    "lead": "Starts Saturday, January 30, 2027 · Applications open.",
     "detail": "Twenty free places, Saturdays 10:00 AM–2:00 PM."
   },
   "cohort": {
     "name": "January cohort",
-    "line": "January cohort · Twenty places · Saturdays 10:00 AM–2:00 PM",
-    "applications": "Applications are open for January."
+    "line": "Starts Saturday, January 30, 2027 · Twenty places · Saturdays 10:00 AM–2:00 PM",
+    "applications": "Applications are open. The cohort starts Saturday, January 30, 2027 and runs eight Saturdays to March 20, 2027."
   },
   "donationUrl": ""
 }
+
