@@ -1,13 +1,12 @@
 {
   "announcement": {
-    "lead": "Starts Saturday, January 30, 2027 · Applications open.",
-    "detail": "Twenty free places, Saturdays 10:00 AM–2:00 PM."
+    "lead": "Starts Saturday, January 30, 2027 \u00b7 Applications open.",
+    "detail": "Twenty free places, Saturdays 10:00 AM\u20132:00 PM."
   },
   "cohort": {
     "name": "January cohort",
-    "line": "Starts Saturday, January 30, 2027 · Twenty places · Saturdays 10:00 AM–2:00 PM",
+    "line": "Starts Saturday, January 30, 2027 \u00b7 Twenty places \u00b7 Saturdays 10:00 AM\u20132:00 PM",
     "applications": "Applications are open. The cohort starts Saturday, January 30, 2027 and runs eight Saturdays to March 20, 2027."
   },
-  "donationUrl": ""
+  "donationUrl": "https://www.zeffy.com/en-CA/donation-form/put-real-gear-in-their-hands"
 }
-
