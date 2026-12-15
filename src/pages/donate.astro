@@ -18,7 +18,7 @@ const online = donationUrl !== "";
   <section class="page-opening donate-opening">
     <p class="lead">Partners and donors cover the costs; participants pay nothing, ever. Every gift goes to what gets a young person to training and onto a crew.</p>
     {online
-      ? <a class="button" href={donationUrl}>Donate online</a>
+      ? <a class="button" href={donationUrl} target="_blank" rel="noopener noreferrer">Donate online</a>
       : <p class="donate-status" role="note"><strong>Online giving opens soon.</strong> Until then, pledge your gift below and we will reply within a week with how to complete it. We never ask for card or banking details by email.</p>}
   </section>
 
@@ -26,7 +26,7 @@ const online = donationUrl !== "";
     <h2 id="gifts-title">What a gift does</h2>
     <div class="gift-grid">
       {gifts.map((gift) => (
-        <a class="gift-card" href={online ? donationUrl : `/donate/?amount=${gift.amount}#pledge`} data-gift-amount={gift.amount}>
+        <a class="gift-card" target={online ? "_blank" : undefined} rel={online ? "noopener noreferrer" : undefined} href={online ? donationUrl : `/donate/?amount=${gift.amount}#pledge`} data-gift-amount={gift.amount}>
           <h3><span>${gift.amount}</span>{gift.title}</h3>
           <p>{gift.text}</p>
           <p class="gift-cta">{online ? "Donate online" : `Pledge $${gift.amount}`}<span aria-hidden="true"> →</span></p>
@@ -84,3 +84,4 @@ const online = donationUrl !== "";
 })();
 </script>
 </Site>
+
